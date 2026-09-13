@@ -1,4 +1,7 @@
 import Navbar from "./components/Navbar";
+import client from "./data/client";
+import Hero from "./components/Hero";
+
 function App() {
 
   const links = [
@@ -27,13 +30,17 @@ function App() {
   return (
     <>
       <Navbar 
-        name="Felix Lamarca"
+        name={client.name}
+        profession={client.profession}
         links={links}
-        buttonText="Entre em contato"
+        buttonText={client.buttonText}
+      />
+
+      <Hero
+        name={client.name}
+        profession={client.profession}
       />
     </>
-
-    
 
   );
 }
