@@ -2,7 +2,7 @@ import Navbar from "./components/Navbar";
 import client from "./data/client";
 import Hero from "./components/Hero";
 import heroImage from "./assets/hero.jpg";
-import logo from "./assets/logo.jpg";
+//import logo from "./assets/logo.jpg";
 
 function App() {
 
@@ -44,7 +44,7 @@ function App() {
         headline={client.headline}
         description={client.description}
         heroButtonText={client.heroButtonText}
-        heroImage={logo}
+        heroImage={heroImage}
       />
     </>
 

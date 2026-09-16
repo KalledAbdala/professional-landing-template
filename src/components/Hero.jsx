@@ -2,13 +2,12 @@ import "./Hero.css";
 
 function Hero({name, profession, headline, description, heroButtonText, heroImage}){
     return(
-        <section>
+        <section className="hero">
             <div className="hero-content">
-                <p>{profession}</p>
+                <p className="hero-profession">{profession}</p>
                 <h1>{headline}</h1>
-                <p>{description}</p>
+                <p className="hero-description">{description}</p>
                 <button>{heroButtonText}</button>
-                <p>{name}</p>
             </div>
 
             <div className="hero-image">
