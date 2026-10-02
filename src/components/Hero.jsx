@@ -7,7 +7,7 @@ function Hero({name, profession, headline, description, heroButtonText, heroImag
                 <p className="hero-profession">{profession}</p>
                 <h1>{headline}</h1>
                 <p className="hero-description">{description}</p>
-                <button>{heroButtonText}</button>
+                <button className="hero-button">{heroButtonText}</button>
             </div>
 
             <div className="hero-image">
