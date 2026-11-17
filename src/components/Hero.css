@@ -1,3 +1,11 @@
+:root {
+    --transition-default: 0.3s ease;
+
+    --color-button: #222;
+    --color-button-hover: #444;
+    --color-text-light: white;
+}
+
 .hero {
     display: flex;
     justify-content: space-between;
@@ -52,10 +60,24 @@
     background-color: #222;
     color:  white;
     border-radius: 8px;
+    transition: background-color var(--transition-default), transform 0.4s ease, box-shadow var(--transition-default);
+    cursor: pointer;
+    user-select: none;
 }
 
 .hero-button:hover {
-    background-color: #444;
+    background-color: var(--color-button-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.hero-button:focus-visible {
+    outline: 3px solid #777;
+    outline-offset: 4px;
+}
+
+.hero-button:active {
+    transform: translateY(-1px) scale(0.97);
 }
 
 @media (max-width: 912px) {
